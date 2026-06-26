@@ -1,0 +1,5 @@
+[     246ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://saas-demo-bay.vercel.app/signup:0
+[     347ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://saas-demo-bay.vercel.app/favicon.ico:0
+[    3712ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://saas-demo-bay.vercel.app/signup:0
+[    4601ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://saas-demo-bay.vercel.app/signup:0
+[    9635ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://saas-demo-bay.vercel.app/login:0
